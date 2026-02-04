@@ -120,3 +120,6 @@ Electrical & Electronics Engineering
 Hacettepe University
 
 ---
+
+⭐ If you find this project interesting, consider starring the repo!
+
