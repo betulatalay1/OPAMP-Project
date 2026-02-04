@@ -33,6 +33,9 @@ Developed as part of the **ELE313 Electronics II Laboratory**, the project demon
 ---
 
 ## ⚙️ Circuit Architecture
+<p align="center">
+<img width="1251" height="679" alt="image" src="https://github.com/user-attachments/assets/fc7fd609-6f43-4b9b-a6bc-bbefa6db12f1" />
+</p>
 
 ### 1️⃣ Current Mirror
 Provides a stable ~1 mA reference current for biasing.
@@ -83,8 +86,9 @@ Designed in **KiCad** with focus on:
 ### 📷 PCB Preview
 
 <p align="center">
-<img src="Images/pcb1.png" width="400"/>
-<img src="Images/pcb2.png" width="400"/>
+<img width="378" height="379" alt="image" src="https://github.com/user-attachments/assets/ee355e38-e819-4dac-889a-15f768df4a9b" />
+<img width="426" height="292" alt="image" src="https://github.com/user-attachments/assets/edbfe1b6-6aaf-4f27-962f-a29a284b0828" />
+
 </p>
 
 ---
